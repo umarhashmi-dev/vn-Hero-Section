@@ -9,8 +9,8 @@
   border-radius: 12px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
   z-index: 999;
-  width: calc(100% - 3rem);
-  max-width: 75rem;
+  width: calc(75rem - 2.5rem);
+  max-width: calc(100vw - 3rem);
   box-sizing: border-box;
   overflow: hidden;
 }
