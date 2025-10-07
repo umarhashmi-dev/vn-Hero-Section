@@ -1,16 +1,14 @@
 /* Mega Dropdown Styles - Full Width Design */
 .mega-dropdown {
-  position: fixed;
-  top: calc(5rem + 1.5rem + 8px);
-  left: 50%;
-  transform: translateX(-50%);
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 1.25rem;
+  right: 1.25rem;
   background: white;
   border: 1px solid #e5e7eb;
   border-radius: 12px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
   z-index: 999;
-  width: calc(75rem - 2.5rem);
-  max-width: calc(100vw - 3rem);
   box-sizing: border-box;
   overflow: hidden;
 }

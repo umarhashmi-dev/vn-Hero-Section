@@ -26,6 +26,7 @@
   border-radius: 0 0 1rem 1rem;
   box-shadow: 0 2px 8px 0 rgba(0, 0, 0, 0.08);
   gap: 1rem;
+  position: relative;
 }
 
 /* Logo */
@@ -75,7 +76,7 @@
 }
 
 .nav-item-dropdown {
-  position: relative;
+  position: static;
 }
 
 .dropdown-trigger {
